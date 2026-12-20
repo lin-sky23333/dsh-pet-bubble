@@ -44,6 +44,8 @@ function createHarness(t, config = {}) {
 
   apply(ctx, {
     enabled: false,
+    // Host route tests never touch the real Coopanion extension discovery file.
+    preferBridge: false,
     minIntervalMs: 25_000,
     doneMinGapMs: 6_000,
     includeDone: true,

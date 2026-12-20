@@ -3,12 +3,15 @@
 # defaults below match the built-in defaults. minIntervalMs and doneMinGapMs
 # are milliseconds; keep the pacing generous so the pet's LLM gets one
 # meaningful update at a time. The four activity options can also be changed
-# and persisted from DSH -> Settings -> 桌宠气泡.
+# and persisted from DSH -> Settings -> 桌宠气泡. preferBridge=true prefers
+# the optional Coopanion extension for direct delivery and falls back to the
+# console websocket when that extension is not installed or not running.
 - insert:
     - id: dsh-pet-bubble
       name: dsh-pet-bubble
       config:
         enabled: true
+        preferBridge: true
         consoleUrl: 'ws://127.0.0.1:17788/ws/providers/world%3Aconsole/panels/chat'
         reporterName: 'DSH工作播报'
         minIntervalMs: 25000

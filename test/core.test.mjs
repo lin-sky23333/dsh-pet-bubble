@@ -241,11 +241,14 @@ test('config validates loopback console target and numeric bounds', () => {
   assert.equal(config.minIntervalMs, 3_000)
   assert.equal(config.doneMinGapMs, 60_000)
   assert.equal(config.reporterName, 'x')
+  assert.equal(config.preferBridge, true)
+  assert.equal(normalizeConfig({ preferBridge: false }).preferBridge, false)
 
   assert.deepEqual(normalizeConfig({}), {
     enabled: true,
     consoleUrl: DEFAULT_CONSOLE_URL,
     reporterName: 'DSH工作播报',
+    preferBridge: true,
     minIntervalMs: 25_000,
     doneMinGapMs: 6_000,
     includeDone: true,

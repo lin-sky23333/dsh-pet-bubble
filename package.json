@@ -1,7 +1,7 @@
 {
   "name": "dsh-pet-bubble",
-  "version": "0.2.0",
-  "description": "让 DSH 把查看文件、写入内容和任务收尾的过程，通过 Coopanion 桌宠气泡播报出来，并在设置里调节活跃程度。",
+  "version": "0.3.0",
+  "description": "让 DSH 把查看文件、写入内容和任务收尾的过程，通过 Coopanion 桌宠气泡播报出来；支持配套 Coopanion 扩展直连，并可在设置里调节活跃程度。",
   "keywords": [
     "dsh",
     "dsh-plugin",
@@ -37,7 +37,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test test/core.test.mjs test/settings.test.mjs test/host.test.mjs"
+    "test": "node --test test/core.test.mjs test/settings.test.mjs test/host.test.mjs test/bridge.test.mjs"
   },
   "engines": {
     "dsh": "^0.3.0-rc.2"
