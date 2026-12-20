@@ -1,0 +1,55 @@
+{
+  "name": "dsh-pet-bubble",
+  "version": "0.2.0",
+  "description": "让 DSH 把查看文件、写入内容和任务收尾的过程，通过 Coopanion 桌宠气泡播报出来，并在设置里调节活跃程度。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "desktop-pet",
+    "coopanion"
+  ],
+  "author": "lin-sky23333",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lin-sky23333/dsh-pet-bubble.git"
+  },
+  "homepage": "https://github.com/lin-sky23333/dsh-pet-bubble#readme",
+  "bugs": {
+    "url": "https://github.com/lin-sky23333/dsh-pet-bubble/issues"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./core": "./lib/core.js",
+    "./settings": "./lib/settings.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "docs",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/core.test.mjs test/settings.test.mjs test/host.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "license": "MIT"
+}

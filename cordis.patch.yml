@@ -1,0 +1,16 @@
+# dsh-pet-bubble bundle patch: one host row; the browser settings panel is
+# loaded from the package's dsh.client entry. Every option is optional and the
+# defaults below match the built-in defaults. minIntervalMs and doneMinGapMs
+# are milliseconds; keep the pacing generous so the pet's LLM gets one
+# meaningful update at a time. The four activity options can also be changed
+# and persisted from DSH -> Settings -> 桌宠气泡.
+- insert:
+    - id: dsh-pet-bubble
+      name: dsh-pet-bubble
+      config:
+        enabled: true
+        consoleUrl: 'ws://127.0.0.1:17788/ws/providers/world%3Aconsole/panels/chat'
+        reporterName: 'DSH工作播报'
+        minIntervalMs: 25000
+        doneMinGapMs: 6000
+        includeDone: true
